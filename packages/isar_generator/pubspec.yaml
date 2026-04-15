@@ -12,7 +12,7 @@ publish_to: none
 dependencies:
   isar:
     git:
-      url: https://github.com/Giuspepe/isar-2.5.0
+      url: https://github.com/GetGreenline/isar-2.5.0
       path: packages/isar
   build: ^2.4.0
   source_gen: ^2.0.0
