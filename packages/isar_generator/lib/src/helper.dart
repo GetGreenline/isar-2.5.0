@@ -33,11 +33,11 @@ extension ClassElementX on ClassElement {
 
   List<PropertyInducingElement> get allAccessors {
     return [
-      ...accessors.mapNotNull((e) => e.variable),
+      ...accessors.mapNotNull((e) => e.variable2),
       if (collectionAnnotation!.inheritance)
         for (var supertype in allSupertypes) ...[
           if (!supertype.isDartCoreObject)
-            ...supertype.accessors.mapNotNull((e) => e.variable)
+            ...supertype.accessors.mapNotNull((e) => e.variable2)
         ]
     ]
         .where(
@@ -88,7 +88,7 @@ extension PropertyElementX on PropertyInducingElement {
           }
         }
       }
-      element = element.enclosingElement;
+      element = element.enclosingElement3;
     }
     return null;
   }
